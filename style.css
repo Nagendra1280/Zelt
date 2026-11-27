@@ -39,28 +39,39 @@ canvas {
     top: 3%;
     border-radius: 20px;
     height: 10vh;
-    width: 30vw;
+    width: 50vw;
     background-color: #ffffff54;
     backdrop-filter: blur(10px);
-    padding: 0px 5px;
+    padding: 0px 25px;
 }
 
 #nav>img {
-    width: 10%;
+    width: 8%;
+    min-width: 80px;
 }
 
 #nav>button {
-    padding: 20px 10px;
+    padding: 15px 25px;
     border-radius: 10px;
     border: none;
     background-color: #ffcd6d;
     font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+#center-nav {
+    display: flex;
+    gap: 35px;
+    align-items: center;
 }
 
 #center-nav>a {
     text-decoration: none;
-    color: #000;
-    font-size: 15px;
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 #page>h1 {
@@ -199,7 +210,8 @@ canvas {
 #right-page5>h4{
     font-weight: 500;
     width: 70%;
-    color: #96969685;
+    color: #2c2c2c;
+    line-height: 1.6;
 }
 #right-page5>button{
     padding: 10px 20px;
